@@ -460,7 +460,7 @@
             '<section class="promo-receipt"><span class="promo-kicker">SOURCE RECEIPT</span><dl data-promo-receipt>' + sourceReceipt(selection) + '</dl></section>' +
           '</aside>' +
         '</div>' : emptyMessage()) +
-      '<footer class="promo-kit-footer"><b>FOUR SEASONS MARKETS</b><span>LOCAL FOOD · LOCAL GOODS · PEOPLE YOU CAN MEET</span><small>Independent redesign preview · operating adoption and live service connections require organizer approval.</small></footer>' +
+      '<footer class="promo-kit-footer"><b>FOUR SEASONS MARKETS</b><span>LOCAL FOOD · LOCAL GOODS · PEOPLE YOU CAN MEET</span><small>Independent market guide · operating adoption and live service connections require organizer approval.</small></footer>' +
       '<div class="promo-live" role="status" aria-live="polite" aria-atomic="true" data-promo-live></div>';
     bindLoaded();
     if (selection) drawCurrent();
